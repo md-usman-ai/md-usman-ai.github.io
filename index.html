@@ -215,6 +215,7 @@
     <a class="name" href="#top">Mohammed Usman F</a>
     <nav aria-label="Sections">
       <a href="#about">About</a>
+      <a href="#experience">Experience</a>
       <a href="#projects">Projects</a>
       <a href="#skills">Skills</a>
       <a href="#education">Education</a>
@@ -251,6 +252,27 @@
       <h2>About</h2>
       <p>I'm finishing my MCA at Sri Siddhartha Institute of Technology in Tumkuru and looking for my first AI/ML engineering role.</p>
       <p>I care about the parts of AI that make a system dependable: retrieving the right evidence, keeping outputs traceable, and falling back cleanly when a model call fails. Each of my projects pairs a model with a real backend, so an idea goes from data to a working API.</p>
+    </div>
+  </section>
+
+  <section class="block" id="experience">
+    <div class="wrap">
+      <h2>Experience</h2>
+      <article class="project">
+        <div>
+          <h3>Python Full Stack Intern</h3>
+          <p class="when">February 2026 to June 2026</p>
+          <p class="stack">Skyllx Technologies Pvt. Ltd. · Bengaluru</p>
+        </div>
+        <div>
+          <p class="lead">Contributed to full-stack web development using Python and Django, building practical experience with backend features and application workflows.</p>
+          <ul class="points">
+            <li>Built Django website features and REST APIs, including session handling and authentication.</li>
+            <li>Applied Python libraries such as Pandas and NumPy during development.</li>
+            <li>Collaborated with developers on documentation and technical enhancements.</li>
+          </ul>
+        </div>
+      </article>
     </div>
   </section>
 
@@ -396,6 +418,7 @@
   // Passages the search runs over. "kw" adds related words that are not shown.
   var CHUNKS = [
     { src: "Summary", text: "Entry-level AI/ML engineer with an MCA (CGPA 8.7/10) and an AI-ML Engineer certificate. Builds AI systems end to end, from data ingestion and embeddings to model integration, evaluation and API delivery.", kw: "about who introduction overview profile fresher" },
+    { src: "Python Full Stack Intern", href: "#experience", text: "Python Full Stack Intern at Skyllx Technologies Pvt. Ltd. in Bengaluru from February to June 2026. Built Django website features and REST APIs, including session handling and authentication; applied Pandas and NumPy; collaborated on documentation and technical enhancements.", kw: "work employment internship experience full stack django python APIs authentication sessions pandas numpy" },
     { src: "AI Candidate Screening System", href: "#rag", text: "Built an end-to-end RAG pipeline: resume parsing and profile extraction, chunking with overlap, local sentence-transformer embeddings, and retrieval from per-role ChromaDB collections.", kw: "retrieval augmented generation vector search llm" },
     { src: "AI Candidate Screening System", href: "#rag", text: "Generates interview questions and summaries grounded in retrieved context using the Claude API, with deterministic fallbacks so the pipeline keeps working if the LLM call fails.", kw: "rag error handling reliability robust prompt" },
     { src: "AI Candidate Screening System", href: "#rag", text: "Stores each question's retrieval query and source chunks for traceability, and adapts question difficulty from answer-quality signals.", kw: "rag explainability evidence adaptive" },
