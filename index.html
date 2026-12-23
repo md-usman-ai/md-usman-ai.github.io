@@ -8,10 +8,10 @@
 <meta name="theme-color" content="#faf6ef" id="metaThemeColor">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Mohammed Usman F | AI/ML Engineer Portfolio">
-<meta property="og:description" content="Fresher in Bangalore building grounded RAG systems, GPU-resident TensorRT inference pipelines, and Python backends. MCA, CGPA 8.7.">
+<meta property="og:description" content="Fresher in Bangalore building grounded RAG systems, TensorRT inference pipelines, and Python backends. MCA, CGPA 8.7.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Mohammed Usman F | AI/ML Engineer Portfolio">
-<meta name="twitter:description" content="RAG systems, GPU inference services (3.05x TensorRT speedup), and Python backends.">
+<meta name="twitter:description" content="RAG systems, GPU inference (3.05x TensorRT speedup, team project), and Python backends.">
 <!-- Optional: add <meta property="og:image" content="https://your-domain.com/preview.png"> after deploying -->
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231c2438'/%3E%3Crect x='5' y='5' width='54' height='54' rx='12' fill='none' stroke='%23b4502b' stroke-width='3'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial,sans-serif' font-weight='900' font-size='34' fill='%23faf6ef'%3EU%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1125,10 +1125,11 @@
 
       <div class="metrics" aria-label="Key highlights">
         <div class="metric"><strong>8.7 / 10</strong><span>MCA CGPA · SSIT Tumkuru</span></div>
-        <div class="metric"><strong>3.05x</strong><span>TensorRT speedup over PyTorch</span></div>
-        <div class="metric"><strong>&lt; 4 ms</strong><span>Multi-stream GPU latency</span></div>
+        <div class="metric"><strong>3.05x</strong><span>TensorRT vs PyTorch (team)</span></div>
+        <div class="metric"><strong>&lt; 4 ms</strong><span>Avg. TensorRT inference (team)</span></div>
         <div class="metric"><strong>3</strong><span>End-to-end AI &amp; backend systems</span></div>
       </div>
+
 
       <div class="ask">
         <h2>Ask this portfolio</h2>
@@ -1146,7 +1147,7 @@
   <section class="block about" id="about">
     <div class="wrap">
       <h2>About</h2>
-      <p>I'm finishing my MCA at Sri Siddhartha Institute of Technology in Tumkuru and looking for my first AI/ML engineering role.</p>
+      <p>I completed my MCA at Sri Siddhartha Institute of Technology in Tumkuru in August 2026 and I'm looking for my first AI/ML engineering role.</p>
       <p>I care about the parts of AI that make a system dependable: retrieving the right evidence, keeping outputs traceable, and falling back cleanly when a model call fails. Each of my projects pairs a model with a real backend, so an idea goes from data to a working API.</p>
     </div>
   </section>
@@ -1181,24 +1182,24 @@
           <h3>AI Candidate Screening System</h3>
           <p class="when">2026</p>
           <p class="stack">FastAPI, ChromaDB, sentence-transformers, Claude API, Next.js, SQLAlchemy</p>
-          <p class="links"><a href="https://github.com/Usman1032/interviewiq-rag" target="_blank" rel="noopener">GitHub repository</a>, <a href="https://drive.google.com/file/d/1WXbFnHGZ6qJ7kPkAeRsmmU3L1IOn0uCR/view?usp=sharing" target="_blank" rel="noopener">Demo video</a></p>
+          <p class="links"><a href="https://github.com/md-usman-ai/interviewiq-rag" target="_blank" rel="noopener">GitHub repository</a>, <a href="https://drive.google.com/file/d/1WXbFnHGZ6qJ7kPkAeRsmmU3L1IOn0uCR/view?usp=sharing" target="_blank" rel="noopener">Demo video</a></p>
         </div>
         <div>
-          <p class="lead">A RAG-powered interview simulator that turns a resume into grounded interview questions and keeps working when the LLM does not.</p>
-          <div class="story"><h4>The problem</h4><p>Interview questions are often generic and ignore what is actually in a candidate’s resume. A tool that depends on an LLM can also stop working when the model call fails.</p><h4>My approach</h4><p>I split the resume into overlapping chunks, embed them locally, and retrieve the passages relevant to each role from ChromaDB. The Claude API writes questions from that context, and a deterministic fallback takes over if the call fails.</p><h4>Why it matters</h4><p>Every question can be traced back to the lines it came from, so a reviewer can check why it was asked.</p><h4>What I learnt</h4><p>A model call can fail, so the app cannot depend on it alone. I added fixed fallback questions so an interview can still continue.</p></div>
+          <p class="lead">A RAG-powered screening tool that uses a resume and a role knowledge base to ask grounded interview questions and keeps working when the LLM does not.</p>
+          <div class="story"><h4>The problem</h4><p>Interview questions are often generic and ignore what is actually in a candidate’s resume. A tool that depends on an LLM can also stop working when the model call fails.</p><h4>My approach</h4><p>I extract skills from the resume, then search a role-specific knowledge base (chunked, embedded locally and stored in ChromaDB) for each topic. The Claude API writes questions from that context, and a deterministic fallback takes over if the call fails.</p><h4>Why it matters</h4><p>Each question is stored with its retrieval query and retrieved passages, so a reviewer can inspect the context behind it.</p><h4>What I learnt</h4><p>A model call can fail, so the app cannot depend on it alone. I added fixed fallback questions so an interview can still continue.</p></div>
           <p class="flow-hint">Click any stage below to inspect a sample payload:</p>
           <ol class="flow" id="ragFlow" aria-label="Pipeline stages">
             <li tabindex="0" role="button" data-stage="parse" aria-pressed="true" class="selected"><strong>Parse</strong>Extract the candidate profile from the resume.</li>
-            <li tabindex="0" role="button" data-stage="chunk" aria-pressed="false"><strong>Chunk</strong>Split text with overlap so context is not cut mid-thought.</li>
+            <li tabindex="0" role="button" data-stage="chunk" aria-pressed="false"><strong>Chunk</strong>Split role documents into overlapping chunks.</li>
             <li tabindex="0" role="button" data-stage="embed" aria-pressed="false"><strong>Embed</strong>Local sentence-transformer embeddings.</li>
-            <li tabindex="0" role="button" data-stage="retrieve" aria-pressed="false"><strong>Retrieve</strong>Query a ChromaDB collection for each role.</li>
+            <li tabindex="0" role="button" data-stage="retrieve" aria-pressed="false"><strong>Retrieve</strong>Search the role's ChromaDB collection.</li>
             <li tabindex="0" role="button" data-stage="generate" aria-pressed="false"><strong>Generate</strong>Claude API writes questions and summaries from retrieved context.</li>
             <li tabindex="0" role="button" data-stage="fallback" aria-pressed="false" class="branch"><strong>Fall back</strong>Deterministic questions if the LLM call fails.</li>
           </ol>
 
           <div class="rag-inspector" id="ragInspector" aria-live="polite">
             <div class="rag-inspector-head"><strong id="ragStageTitle">Stage 1 · Parse</strong><span>Illustrative sample</span></div>
-            <p id="ragStageDesc">Extracts structured candidate sections and skills from raw PDF/text before chunking.</p>
+            <p id="ragStageDesc">Extracts structured candidate sections and skills from raw PDF/text.</p>
             <pre><code id="ragStageCode">{
   "candidate": "Sample Backend Engineer",
   "sections": ["Summary", "Experience", "Projects", "Skills"],
@@ -1223,14 +1224,14 @@
               <line x1="120" y1="55" x2="148" y2="55" stroke="var(--muted)" stroke-width="1.8" marker-end="url(#arrRag)"/>
 
               <rect x="152" y="24" width="114" height="62" rx="10" fill="var(--surface)" stroke="var(--ink)" stroke-width="1.5"/>
-              <text x="209" y="51" text-anchor="middle" fill="var(--ink)" font-size="13" font-weight="700">2. Chunks</text>
-              <text x="209" y="70" text-anchor="middle" fill="var(--muted)" font-size="11">Overlap window</text>
+              <text x="209" y="51" text-anchor="middle" fill="var(--ink)" font-size="13" font-weight="700">2. Query</text>
+              <text x="209" y="70" text-anchor="middle" fill="var(--muted)" font-size="11">From resume topic</text>
 
               <line x1="266" y1="55" x2="294" y2="55" stroke="var(--muted)" stroke-width="1.8" marker-end="url(#arrRag)"/>
 
               <rect x="298" y="24" width="124" height="62" rx="10" fill="var(--surface)" stroke="var(--sky)" stroke-width="1.8"/>
               <text x="360" y="51" text-anchor="middle" fill="var(--sky)" font-size="13" font-weight="700">3. ChromaDB</text>
-              <text x="360" y="70" text-anchor="middle" fill="var(--muted)" font-size="11">Local Embeddings</text>
+              <text x="360" y="70" text-anchor="middle" fill="var(--muted)" font-size="11">Role documents</text>
 
               <line x1="422" y1="55" x2="452" y2="55" stroke="var(--muted)" stroke-width="1.8" marker-end="url(#arrRag)"/>
 
@@ -1242,7 +1243,7 @@
 
               <rect x="630" y="24" width="178" height="62" rx="10" fill="var(--ink)" stroke="var(--ink)" stroke-width="1.5"/>
               <text x="719" y="51" text-anchor="middle" fill="var(--bg)" font-size="13" font-weight="700">5. Traced Questions</text>
-              <text x="719" y="70" text-anchor="middle" fill="var(--bg)" opacity="0.8" font-size="11">+ Source chunk IDs</text>
+              <text x="719" y="70" text-anchor="middle" fill="var(--bg)" opacity="0.8" font-size="11">+ Source passages</text>
 
               <path d="M 524 86 L 524 124" stroke="var(--amber)" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arrRagAmber)"/>
               <text x="536" y="110" fill="var(--amber)" font-size="10.5" font-weight="600">timeout / error</text>
@@ -1264,20 +1265,20 @@
           <div class="notes">
             <details>
               <summary>Engineering note: Why ChromaDB with local embeddings?</summary>
-              <p>Per-role collections keep retrieval fast and isolated, and local sentence-transformer embeddings avoid extra paid API calls and latency during resume ingestion.</p>
+              <p>Per-role collections keep retrieval fast and isolated, and local sentence-transformer embeddings avoid extra paid API calls and latency during knowledge-base ingestion.</p>
             </details>
             <details>
               <summary>Engineering note: Why overlapping chunks?</summary>
-              <p>A plain fixed split can cut a project bullet in half between two chunks. Overlap preserves context across boundaries so retrieval pulls complete, coherent evidence.</p>
+              <p>A plain fixed split can cut an explanation in half between two chunks. Overlap preserves context across boundaries so retrieval pulls complete, coherent evidence.</p>
             </details>
             <details>
               <summary>Engineering note: Why deterministic fallbacks?</summary>
-              <p>Live LLM APIs can time out, hit rate limits, or fail validation. Storing curated fallback templates ensures the screening flow never crashes mid-interview.</p>
+              <p>Live LLM APIs can time out, hit rate limits, or fail validation. Fixed templates let the interview continue when a model call fails.</p>
             </details>
           </div>
           <ul class="points">
             <li>Stores each question's retrieval query and source chunks, so every output can be traced to its evidence.</li>
-            <li>Adapts question difficulty from answer-quality signals.</li>
+            <li>Adapts question difficulty using answer length as a simple proxy.</li>
             <li>Layered FastAPI backend (routers, services, RAG) with a Next.js front end, plus written notes on architecture and trade-offs.</li>
           </ul>
         </div>
@@ -1287,91 +1288,30 @@
         <div>
           <h3>VisionEdge</h3>
           <p class="when">2026, Axlero Solutions Intern Project Program</p>
-          <p class="stack">Python, FastAPI, TensorRT, CuPy, PyAV, aiortc, React</p>
+          <p class="stack">Python, TensorRT, CuPy, aiortc, aiohttp, React</p>
+          <p class="links"><a href="https://github.com/arazzaq-forgit/Visionedge" target="_blank" rel="noopener">Team GitHub repository</a></p>
         </div>
         <div>
-          <p class="lead">A GPU-resident, real-time video pipeline for object detection, from hardware-accelerated decode to TensorRT inference.</p>
-          <div class="story"><h4>The problem</h4><p>Real-time object detection slows down when video frames keep moving between the CPU and the GPU.</p><h4>My approach</h4><p>The pipeline keeps frames on the GPU, from hardware-accelerated decode to TensorRT inference, with an async FastAPI backend serving several streams and live telemetry over server-sent events.</p><h4>Why it matters</h4><p>It reached a 3.05x speedup over native PyTorch with sub-4 ms latency across concurrent streams.</p><h4>What I learnt</h4><p>A fast model is not enough if frames keep moving between CPU and GPU. Keeping decode and inference on the GPU mattered as much as the model.</p></div>
+          <p class="lead">A team-built object detection project using TensorRT inference, WebRTC streaming and a React dashboard.</p>
+          <div class="story"><h4>The problem</h4><p>Real-time object detection slows down when video frames keep moving between the CPU and the GPU.</p><h4>What the team built</h4><p>A team intern project: a TensorRT and CuPy inference pipeline, with a WebRTC video stream and a React dashboard. Decoded frames are still preprocessed on the CPU before upload to the GPU.</p><h4>Results</h4><p>On an RTX 3050 Laptop GPU, YOLOv8s (FP16) on TensorRT ran 3.05x faster than PyTorch in a raw forward pass. The inference pipeline averaged 3.99 ms (P95 16.02 ms) on synthetic GPU frames.</p></div>
           <div class="bench" id="visionBench">
             <h4>Speedup over native PyTorch</h4>
             <div class="mode-toggle" role="group" aria-label="Pipeline mode comparison">
-              <button class="mode-btn" type="button" data-mode="tensorrt" aria-pressed="true">TensorRT GPU-Resident</button>
+              <button class="mode-btn" type="button" data-mode="tensorrt" aria-pressed="true">TensorRT</button>
               <button class="mode-btn" type="button" data-mode="pytorch" aria-pressed="false">PyTorch Baseline</button>
             </div>
             <div class="bar-row" id="barPytorch"><span>PyTorch</span><div class="track"><i style="width:32.8%"></i></div><b>1.00x</b></div>
             <div class="bar-row fast" id="barTensorrt"><span>VisionEdge</span><div class="track"><i style="width:100%"></i></div><b>3.05x</b></div>
             <div class="bench-stats" aria-live="polite">
               <div class="bench-stat"><strong id="veSpeedup">3.05x</strong><span>Relative speedup</span></div>
-              <div class="bench-stat"><strong id="veLatency">Sub-4 ms</strong><span>Inference latency</span></div>
-              <div class="bench-stat"><strong id="vePath">GPU-Resident</strong><span>Zero CPU frame copies</span></div>
+              <div class="bench-stat"><strong id="veLatency">3.99 ms</strong><span>Average, P95 16.02 ms</span></div>
+              <div class="bench-stat"><strong id="vePath">RTX 3050</strong><span>Laptop GPU, 4 GB</span></div>
             </div>
-            <p class="note" id="veNote">TensorRT GPU-resident pipeline keeps decoded frames on the GPU across concurrent multi-stream inference.</p>
-          </div>
-
-          <button class="visual-card" type="button" data-lightbox-title="VisionEdge · CPU↔GPU Copies vs Zero-Copy GPU Pipeline" aria-label="Zoom VisionEdge architecture diagram">
-            <svg viewBox="0 0 820 220" role="img" aria-label="Comparison of CPU-GPU frame copy pipeline vs GPU-resident TensorRT pipeline">
-              <defs>
-                <marker id="arrVe" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-                  <path d="M 0 0 L 10 5 L 0 10 z" fill="var(--muted)"/>
-                </marker>
-                <marker id="arrVeSky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-                  <path d="M 0 0 L 10 5 L 0 10 z" fill="var(--sky)"/>
-                </marker>
-              </defs>
-              <!-- Baseline row -->
-              <text x="14" y="26" fill="var(--muted)" font-size="11.5" font-weight="700">BASELINE (1.00x) · REPEATED CPU ↔ GPU TRANSFERS</text>
-              <rect x="14" y="38" width="142" height="50" rx="8" fill="var(--surface)" stroke="var(--line)" stroke-width="1.5"/>
-              <text x="85" y="68" text-anchor="middle" fill="var(--muted)" font-size="12" font-weight="600">CPU Decode</text>
-              <line x1="156" y1="63" x2="188" y2="63" stroke="var(--muted)" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arrVe)"/>
-
-              <rect x="192" y="38" width="150" height="50" rx="8" fill="var(--surface)" stroke="var(--line)" stroke-width="1.5"/>
-              <text x="267" y="68" text-anchor="middle" fill="var(--muted)" font-size="12" font-weight="600">Copy → GPU RAM</text>
-              <line x1="342" y1="63" x2="374" y2="63" stroke="var(--muted)" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arrVe)"/>
-
-              <rect x="378" y="38" width="150" height="50" rx="8" fill="var(--surface)" stroke="var(--line)" stroke-width="1.5"/>
-              <text x="453" y="68" text-anchor="middle" fill="var(--muted)" font-size="12" font-weight="600">PyTorch Model</text>
-              <line x1="528" y1="63" x2="560" y2="63" stroke="var(--muted)" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arrVe)"/>
-
-              <rect x="564" y="38" width="150" height="50" rx="8" fill="var(--surface)" stroke="var(--line)" stroke-width="1.5"/>
-              <text x="639" y="68" text-anchor="middle" fill="var(--muted)" font-size="12" font-weight="600">Copy → CPU Host</text>
-
-              <!-- VisionEdge row -->
-              <text x="14" y="128" fill="var(--amber)" font-size="11.5" font-weight="700">VISIONEDGE (3.05x) · GPU-RESIDENT ZERO-COPY PIPELINE</text>
-              <rect x="10" y="138" width="600" height="68" rx="14" fill="var(--amber-soft)" stroke="var(--amber)" stroke-width="1.8"/>
-
-              <rect x="24" y="150" width="166" height="44" rx="8" fill="var(--surface)" stroke="var(--ink)" stroke-width="1.5"/>
-              <text x="107" y="177" text-anchor="middle" fill="var(--ink)" font-size="12" font-weight="700">HW Video Decode (PyAV)</text>
-              <line x1="190" y1="172" x2="218" y2="172" stroke="var(--sky)" stroke-width="2" marker-end="url(#arrVeSky)"/>
-
-              <rect x="222" y="150" width="158" height="44" rx="8" fill="var(--surface)" stroke="var(--sky)" stroke-width="1.8"/>
-              <text x="301" y="177" text-anchor="middle" fill="var(--sky)" font-size="12" font-weight="700">CuPy Pre-process</text>
-              <line x1="380" y1="172" x2="408" y2="172" stroke="var(--sky)" stroke-width="2" marker-end="url(#arrVeSky)"/>
-
-              <rect x="412" y="150" width="182" height="44" rx="8" fill="var(--ink)" stroke="var(--ink)" stroke-width="1.5"/>
-              <text x="503" y="177" text-anchor="middle" fill="var(--bg)" font-size="12" font-weight="700">TensorRT · Sub-4 ms</text>
-
-              <line x1="610" y1="172" x2="640" y2="172" stroke="var(--sky)" stroke-width="2" marker-end="url(#arrVeSky)"/>
-
-              <rect x="644" y="144" width="164" height="56" rx="10" fill="var(--surface)" stroke="var(--sky)" stroke-width="1.8"/>
-              <text x="726" y="169" text-anchor="middle" fill="var(--sky)" font-size="12" font-weight="700">FastAPI + SSE</text>
-              <text x="726" y="187" text-anchor="middle" fill="var(--muted)" font-size="10.5">Live telemetry stream</text>
-            </svg>
-            <div class="visual-cap"><span>Pipeline diagram · Eliminating CPU ↔ GPU bottlenecks</span><b>Click to zoom ↗</b></div>
-          </button>
-
-          <div class="notes">
-            <details>
-              <summary>Engineering note: Why did CPU↔GPU transfers hurt FPS?</summary>
-              <p>PCIe memory copies add overhead on every single frame. Keeping decoded video frames in GPU memory with CuPy before feeding TensorRT removes that repeated round-trip.</p>
-            </details>
-            <details>
-              <summary>Engineering note: Why server-sent events (SSE) for telemetry?</summary>
-              <p>Telemetry flows strictly from server to browser, so SSE gives lightweight real-time updates over plain HTTP without the complexity of managing bidirectional WebSockets.</p>
-            </details>
+            <p class="note" id="veNote">Raw model benchmark, excluding decode and streaming.</p>
           </div>
           <ul class="points">
-            <li>Designed and tested the FastAPI backend, using async orchestration to serve several streams at once.</li>
-            <li>Built a server-sent events API that streams live telemetry so throughput and reliability can be monitored.</li>
+            <li>Built the aiortc streaming server and React WebRTC viewer.</li>
+            <li>Redesigned the frontend dashboard and added a VRAM profiler.</li>
           </ul>
         </div>
       </article>
@@ -1385,7 +1325,7 @@
         </div>
         <div>
           <p class="lead">Predicts a property's value and rental income, then turns the numbers into a clear recommendation.</p>
-          <div class="story"><h4>The problem</h4><p>Judging a property means weighing its price, likely rent, loan cost and return together, which is hard to do by hand.</p><h4>My approach</h4><p>Random Forest models predict value and rental income from engineered features. A finance engine then works out EMI, ROI, affordability and an investment score inside a Django app.</p><h4>Why it matters</h4><p>The numbers become a plain Buy, Hold or Avoid recommendation with a report and charts.</p><h4>What I learnt</h4><p>A predicted price alone does not help someone decide. I added EMI, ROI and affordability checks to turn predictions into a recommendation.</p></div>
+          <div class="story"><h4>The problem</h4><p>Judging a property means weighing its price, likely rent, loan cost and return together, which is hard to do by hand.</p><h4>My approach</h4><p>Random Forest models, trained on synthetic data, predict value and rental income. A finance engine then works out EMI, ROI, affordability and an investment score inside a Django app.</p><h4>Why it matters</h4><p>The numbers become a plain Buy, Hold or Avoid recommendation with a report and charts.</p><h4>What I learnt</h4><p>A predicted price alone does not help someone decide. I added EMI, ROI and affordability checks to turn predictions into a recommendation.</p></div>
           <div class="verdicts interactive" id="reVerdicts" aria-label="Possible recommendations">
             <span class="verdict buy" data-verdict="buy">BUY</span>
             <span class="verdict hold" data-verdict="hold">HOLD</span>
@@ -1410,7 +1350,7 @@
               <div class="calc-kpi"><strong id="outEmi">₹41,656</strong><span>Est. Monthly EMI</span></div>
               <div class="calc-kpi"><strong id="outYield">5.6%</strong><span>Gross rental yield</span></div>
               <div class="calc-kpi"><strong id="outRatio">67%</strong><span>Rent covers EMI</span></div>
-              <div class="calc-kpi"><strong id="outScore">78 / 100</strong><span id="outVerdictText">Verdict: BUY</span></div>
+              <div class="calc-kpi"><strong id="outScore">62 / 100</strong><span id="outVerdictText">Verdict: HOLD</span></div>
             </div>
           </div>
 
@@ -1470,7 +1410,7 @@
             </details>
           </div>
           <ul class="points">
-            <li>Trained Random Forest models on engineered features (area, BHK, age, floor ratio, location), saved with Joblib and served through Django.</li>
+            <li>Trained Random Forest models on synthetic data with engineered features (area, BHK, age, floor ratio, location), saved with Joblib and served through Django.</li>
             <li>Built a finance engine covering EMI, ROI, affordability and an investment score.</li>
             <li>Produces an analysis report with charts, backed by user, property and analysis models.</li>
           </ul>
@@ -1490,7 +1430,7 @@
         <dt>Data and vector infrastructure</dt>
         <dd>ChromaDB, sentence-transformers embeddings, chunking and retrieval, ingestion and preprocessing pipelines, Pandas, NumPy, SQL, SQLite, MySQL.</dd>
         <dt>Inference and serving</dt>
-        <dd>FastAPI, Django, REST APIs, asyncio, server-sent events, TensorRT, CuPy, GPU-accelerated inference, Joblib model persistence.</dd>
+        <dd>FastAPI, Django, REST APIs, asyncio, TensorRT, CuPy, GPU-accelerated inference, Joblib model persistence.</dd>
         <dt>Programming and tools</dt>
         <dd>Python, JavaScript, Next.js and React, SQLAlchemy, Git, GitHub, Docker, Jenkins, CI/CD, Linux (working knowledge).</dd>
       </dl>
@@ -1562,20 +1502,19 @@
   var CHUNKS = [
     { src: "Summary", text: "Entry-level AI/ML engineer with an MCA (CGPA 8.7/10) and an AI-ML Engineer certificate. Builds AI systems end to end, from data ingestion and embeddings to model integration, evaluation and API delivery.", kw: "about who introduction overview profile fresher" },
     { src: "Python Full Stack Intern", href: "#experience", text: "Python Full Stack Intern at Skyllx Technologies Pvt. Ltd. in Bengaluru from February to June 2026. Built Django website features and REST APIs, including session handling and authentication; applied Pandas and NumPy; collaborated on documentation and technical enhancements.", kw: "work employment internship experience full stack django python APIs authentication sessions pandas numpy" },
-    { src: "AI Candidate Screening System", href: "#rag", text: "Built an end-to-end RAG pipeline: resume parsing and profile extraction, chunking with overlap, local sentence-transformer embeddings, and retrieval from per-role ChromaDB collections.", kw: "retrieval augmented generation vector search llm" },
+    { src: "AI Candidate Screening System", href: "#rag", text: "Built an end-to-end RAG pipeline: resume profile extraction, knowledge-base chunking with overlap, local sentence-transformer embeddings, and retrieval from per-role ChromaDB collections.", kw: "retrieval augmented generation vector search llm" },
     { src: "AI Candidate Screening System", href: "#rag", text: "Generates interview questions and summaries grounded in retrieved context using the Claude API, with deterministic fallbacks so the pipeline keeps working if the LLM call fails.", kw: "rag error handling reliability robust prompt" },
-    { src: "AI Candidate Screening System", href: "#rag", text: "Stores each question's retrieval query and source chunks for traceability, and adapts question difficulty from answer-quality signals.", kw: "rag explainability evidence adaptive" },
+    { src: "AI Candidate Screening System", href: "#rag", text: "Stores each question's retrieval query and source chunks for traceability, and adapts question difficulty using answer length.", kw: "rag explainability evidence adaptive" },
     { src: "AI Candidate Screening System", href: "#rag", text: "Exposes the system through a layered FastAPI REST backend (routers, services, RAG) with a Next.js front end, and documents the architecture and trade-offs.", kw: "api backend frontend react architecture design" },
-    { src: "VisionEdge", href: "#visionedge", text: "Designed and tested a FastAPI backend for a GPU-resident real-time object detection pipeline, combining hardware-accelerated video decode with TensorRT-optimized inference.", kw: "computer vision gpu video internship axlero nvidia" },
-    { src: "VisionEdge", href: "#visionedge", text: "Achieved a 3.05x speedup over native PyTorch with sub-4ms latency, using async orchestration for concurrent multi-stream inference.", kw: "performance faster fast benchmark optimization gpu inference tensorrt" },
-    { src: "VisionEdge", href: "#visionedge", text: "Built a server-sent events API for live telemetry to monitor throughput and reliability.", kw: "streaming monitoring realtime metrics" },
+    { src: "VisionEdge", href: "#visionedge", text: "Built the aiortc streaming server, React WebRTC viewer and VRAM profiler for a team object detection project.", kw: "computer vision gpu video streaming backend" },
+    { src: "VisionEdge", href: "#visionedge", text: "Team benchmark: TensorRT ran 3.05x faster than PyTorch on a raw YOLOv8s forward pass on an RTX 3050 Laptop GPU.", kw: "performance fast benchmark gpu inference latency tensorrt" },
     { src: "Real Estate Investment Decision Platform", href: "#realestate", text: "Trained Random Forest models for property value and rental income prediction, using features such as area, BHK, age, floor ratio and location, persisted with Joblib and served through a Django backend.", kw: "machine learning scikit-learn prediction regression housing" },
     { src: "Real Estate Investment Decision Platform", href: "#realestate", text: "Built a finance engine (EMI, ROI, affordability, investment score) and a BUY / HOLD / AVOID analysis report with charts, backed by user, property and analysis database models.", kw: "django database charts recommendation" },
-    { src: "About", href: "#about", text: "Finishing an MCA and looking for a first AI/ML engineering role. Cares about dependable AI systems: retrieving the right evidence, keeping outputs traceable, and falling back cleanly when a model call fails.", kw: "motivation interests goals looking for job" },
+    { src: "About", href: "#about", text: "Completed an MCA in August 2026 and looking for a first AI/ML engineering role. Cares about dependable AI systems: retrieving the right evidence, keeping outputs traceable, and falling back cleanly when a model call fails.", kw: "motivation interests goals looking for job" },
     { src: "Skills: GenAI and LLMs", href: "#skills", text: "Retrieval-Augmented Generation (RAG), Claude API integration, prompt engineering, grounded generation, agentic workflows, fallback and error handling for LLM calls.", kw: "skills generative ai" },
     { src: "Skills: ML and deep learning", href: "#skills", text: "CNNs, attention, transformer architectures, loss functions, optimization, evaluation metrics, scikit-learn, Random Forest, feature engineering, model evaluation.", kw: "skills neural networks machine learning" },
     { src: "Skills: data and vector infrastructure", href: "#skills", text: "ChromaDB, sentence-transformers embeddings, chunking and retrieval, data ingestion and preprocessing pipelines, Pandas, NumPy, SQL, SQLite, MySQL.", kw: "skills databases data" },
-    { src: "Skills: inference and serving", href: "#skills", text: "FastAPI, Django, REST APIs, asyncio, server-sent events, TensorRT, CuPy, GPU-accelerated inference, Joblib model persistence.", kw: "skills deployment production serving" },
+    { src: "Skills: inference and serving", href: "#skills", text: "FastAPI, Django, REST APIs, asyncio, TensorRT, CuPy, GPU-accelerated inference, Joblib model persistence.", kw: "skills deployment production serving" },
     { src: "Skills: programming and tools", href: "#skills", text: "Python, JavaScript, Next.js and React, SQLAlchemy, Git, GitHub, Docker, Jenkins, CI/CD, Linux (working knowledge).", kw: "skills languages devops" },
     { src: "Education", href: "#education", text: "Master of Computer Applications at Sri Siddhartha Institute of Technology, Tumkuru (Sep 2024 to Aug 2026), CGPA 8.7/10. BSc in Computer Science at Government First Grade College, Tumkuru (2021 to 2024), CGPA 7.66/10.", kw: "university college degree school study masters mca bsc grades cgpa" },
     { src: "Certifications", href: "#education", text: "AI-Machine Learning Engineer Certificate (150 hrs) from Reliance Foundation Skilling Academy, Skill India Digital (NSDC), Aug 2026. Django Full Stack Development, SSIT, May 2025. Junior Software Developer, NSQF Level 3, Jul 2024.", kw: "certificate course training nsdc" },
@@ -1862,7 +1801,7 @@
   const RAG_STAGES = {
     parse: {
       title: 'Stage 1 · Parse',
-      desc: 'Extracts structured candidate sections and skills from raw PDF/text before chunking.',
+      desc: 'Extracts structured candidate sections and skills from raw PDF/text.',
       code: `{
   "candidate": "Sample Backend Engineer",
   "sections": ["Summary", "Experience", "Projects", "Skills"],
@@ -1871,11 +1810,11 @@
     },
     chunk: {
       title: 'Stage 2 · Chunk',
-      desc: 'Splits text with an overlap window so key sentences and metrics stay intact across chunk boundaries.',
+      desc: 'Splits role documents into 800-character chunks with a 120-character overlap.',
       code: `{
-  "chunk_id": "exp_02",
-  "window": "250 words · 40-word overlap",
-  "text": "Built REST APIs with FastAPI & SQLAlchemy; added Redis caching to cut p95 latency."
+  "chunk_id": "backend_engineer:sample_backend_concepts.txt:2",
+  "window": "800 characters, 120 overlap",
+  "text": "Caching reduces repeated database reads..."
 }`
     },
     embed: {
@@ -1883,7 +1822,7 @@
       desc: 'Converts each chunk into a dense vector locally with sentence-transformers — zero external API cost.',
       code: `{
   "model": "sentence-transformers (local)",
-  "chunk_id": "exp_02",
+  "chunk_id": "backend_engineer:sample_backend_concepts.txt:2",
   "vector_dim": 384,
   "sample_values": [0.041, -0.118, 0.273, "..."]
 }`
@@ -1892,27 +1831,27 @@
       title: 'Stage 4 · Retrieve',
       desc: 'Queries the role-specific ChromaDB collection and keeps the top matching passages with source IDs.',
       code: `{
-  "collection": "backend_engineer_role",
+  "collection": "kb_backend_engineer",
   "query": "API performance optimization & caching",
-  "top_match": { "chunk_id": "exp_02", "similarity": 0.86 }
+  "top_match": { "chunk_id": "backend_engineer:sample_backend_concepts.txt:2", "similarity": 0.86 }
 }`
     },
     generate: {
       title: 'Stage 5 · Generate (Claude API)',
-      desc: 'Prompts Claude with only the retrieved passages and stores the evidence links alongside each question.',
+      desc: 'Prompts Claude with the candidate profile and retrieved passages, then stores the passages with the question.',
       code: `{
-  "source_chunk": "exp_02",
+  "source": "sample_backend_concepts.txt",
   "question": "How did you decide what to cache in Redis and how did you handle invalidation?",
   "difficulty": "medium"
 }`
     },
     fallback: {
       title: 'Stage 6 · Deterministic Fallback',
-      desc: 'If the LLM API times out or returns an error, fixed role-aware templates keep the interview running.',
+      desc: 'If the LLM API times out or returns an error, fixed templates keep the interview running.',
       code: `{
   "status": "llm_unavailable -> fallback_used",
-  "question": "Walk through an API endpoint you optimized and how you measured the speedup.",
-  "traceable": true
+  "question": "Walk me through how you would apply redis in a real Backend Engineer project, including one trade-off you'd consider.",
+  "template_based": true
 }`
     }
   };
@@ -1955,18 +1894,8 @@
   const veNote = document.getElementById('veNote');
 
   const VE_MODES = {
-    tensorrt: {
-      speedup: '3.05x',
-      latency: 'Sub-4 ms',
-      path: 'GPU-Resident',
-      note: 'TensorRT GPU-resident pipeline keeps decoded frames on the GPU across concurrent multi-stream inference.'
-    },
-    pytorch: {
-      speedup: '1.00x',
-      latency: 'Baseline',
-      path: 'CPU ↔ GPU Copies',
-      note: 'Native PyTorch baseline pays repeated host-device copy overhead between decode and inference on every frame.'
-    }
+    tensorrt: { speedup: '3.05x', latency: '3.99 ms', path: 'RTX 3050', note: 'Raw model benchmark, excluding decode and streaming.' },
+    pytorch: { speedup: '1.00x', latency: 'Baseline', path: 'RTX 3050', note: 'Raw PyTorch FP16 forward pass, the comparison baseline.' }
   };
 
   modeBtns.forEach(btn => {
@@ -2006,7 +1935,7 @@
     const ratioPct = (monthlyRent / emi) * 100;
 
     // Illustrative score from rental yield & EMI coverage
-    const score = Math.round(Math.min(100, Math.max(15, yieldPct * 11 + ratioPct * 0.25)));
+    const score = Math.round(Math.min(100, Math.max(15, yieldPct * 4 + ratioPct * 0.6)));
     let verdict = 'avoid';
     if (score >= 66) verdict = 'buy';
     else if (score >= 46) verdict = 'hold';
