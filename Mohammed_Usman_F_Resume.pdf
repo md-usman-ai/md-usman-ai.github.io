@@ -1,0 +1,548 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
+/AcroForm 12 0 R
+>>
+endobj
+2 0 obj
+<<
+/Count 1
+/Kids [ 3 0 R ]
+/Type /Pages
+>>
+endobj
+3 0 obj
+<<
+/MediaBox [ 0 0 595.275574 841.889771 ]
+/Parent 2 0 R
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Contents 4 0 R
+/Resources 6 0 R
+/Annots [ 15 0 R 16 0 R ]
+>>
+endobj
+4 0 obj
+[ 17 0 R 18 0 R ]
+endobj
+5 0 obj
+[ /ASCII85Decode /FlateDecode ]
+endobj
+6 0 obj
+<<
+/Font 7 0 R
+/ProcSet 11 0 R
+>>
+endobj
+7 0 obj
+<<
+/F1 14 0 R
+/T1_0 8 0 R
+/T1_1 9 0 R
+/T1_2 10 0 R
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/BaseFont /Helvetica-Oblique
+/Encoding /WinAnsiEncoding
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+11 0 obj
+[ /ImageB /ImageC /ImageI /PDF /Text ]
+endobj
+12 0 obj
+<<
+/Fields [ ]
+>>
+endobj
+13 0 obj
+<<
+/Author (Mohammed Usman F)
+/CreationDate (D\07220261214133909\05300\04700\047)
+/Creator (\050unspecified\051)
+/Keywords ()
+/ModDate (D\07220261214193302\05305\04730\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (\050unspecified\051)
+/Title (Mohammed Usman F \055 Resume)
+/Trapped /False
+>>
+endobj
+14 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+15 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057Usman1032)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 208.3122 760.5898 297.0162 769.5898 ]
+/Subtype /Link
+/Type /Annot
+/P 3 0 R
+>>
+endobj
+16 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057md\055usman\055ai\056github\056io\057)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 303.8706 760.5898 386.9634 769.5898 ]
+/Subtype /Link
+/Type /Annot
+/P 3 0 R
+>>
+endobj
+17 0 obj
+<<
+/Length 6868
+>>
+stream
+q
+BT
+0 0 0 rg
+/T1_0 19 Tf
+202 783.873 Td
+(Mohammed Usman F)Tj
+0.2 0.2 0.2 rg
+/T1_1 8.8 Tf
+-78.711 -11.8 Td
+(9380201698 | mohammedusmanf483@gmail.com | linkedin.com/in/Mohammed-Usma\n-F)Tj
+ET
+/TouchUp_TextEdit MP
+BT
+0.122 0.227 0.373 rg
+/T1_0 10 Tf
+48.52 752.274 Td
+(SUMMARY)Tj
+ET
+q
+1 0 0 1 48.51969 748.674 cm
+0.122 0.227 0.373 RG
+0.6 w 1 J 
+0 0 m
+498.236 0 l
+S
+Q
+BT
+0 0 0 rg
+/T1_1 9 Tf
+48.52 736.674 Td
+(MCA graduate \(CGPA 8.7/10\) and Python developer. Built a RAG interview\ simulator with ChromaDB and the Claude API, a)Tj
+-0.1229 Tw 0 -11.6 TD
+(real-time GPU video detection service, and a Django app serving ML prope\rty-value predictions. Completed a 150-hour AI/ML)Tj
+0 Tw T*
+(Engineer program and a Python full-stack internship. Seeking entry-level\ Software Engineer, AI/GenAI Engineer, Python)Tj
+T*
+(Developer, or Data Analyst roles.)Tj
+0.122 0.227 0.373 rg
+/T1_0 10 Tf
+0 -18.6 TD
+(TECHNICAL SKILLS)Tj
+ET
+q
+1 0 0 1 48.51969 679.674 cm
+0.122 0.227 0.373 RG
+0.6 w 1 J 
+0 0 m
+498.236 0 l
+S
+Q
+BT
+0 0 0 rg
+/T1_0 9 Tf
+48.52 667.674 Td
+(Languages:)Tj
+/T1_1 9 Tf
+( Python, SQL, JavaScript, PHP, HTML, CSS)Tj
+/T1_0 9 Tf
+0 -11.6 TD
+(Generative AI and LLMs:)Tj
+/T1_1 9 Tf
+( Claude API integration, RAG pipelines, prompt engineering, embeddings \(\sentence-transformers\),)Tj
+T*
+(semantic search)Tj
+/T1_0 9 Tf
+T*
+(Machine Learning and Data:)Tj
+/T1_1 9 Tf
+( scikit-learn, Random Forest, feature engineering, model evaluation, Pan\das, NumPy, data)Tj
+T*
+(cleaning, Joblib, TensorRT inference)Tj
+/T1_0 9 Tf
+T*
+(Backend and APIs:)Tj
+/T1_1 9 Tf
+( FastAPI, Django, REST API design, asyncio, server-sent events, authenti\cation and sessions)Tj
+/T1_0 9 Tf
+T*
+(Databases:)Tj
+/T1_1 9 Tf
+( MySQL, SQLite, SQLAlchemy, ChromaDB \(vector database\))Tj
+/T1_0 9 Tf
+T*
+(Frontend:)Tj
+/T1_1 9 Tf
+( Next.js, React, HTML, CSS, JavaScript)Tj
+/T1_0 9 Tf
+T*
+(Tools and DevOps:)Tj
+/T1_1 9 Tf
+( Git, GitHub, Docker, Jenkins, CI/CD, Linux \(basic\))Tj
+0.122 0.227 0.373 rg
+/T1_0 10 Tf
+0 -18.6 TD
+(PROJECTS)Tj
+ET
+q
+1 0 0 1 48.51969 552.674 cm
+0.122 0.227 0.373 RG
+0.6 w 1 J 
+0 0 m
+498.236 0 l
+S
+Q
+BT
+0 0 0 rg
+/T1_0 9 Tf
+48.52 540.674 Td
+(AI Candidate Screening System \(RAG Interview Simulator\))Tj
+/T1_1 9 Tf
+478.22 0 Td
+(2026)Tj
+0.267 0.267 0.267 rg
+/T1_2 9 Tf
+-478.22 -11.6 Td
+(Python, FastAPI, ChromaDB, sentence-transformers, Claude API, Next.js, S\QLAlchemy)Tj
+0 0 0 rg
+/T1_1 8 Tf
+0 -10.6 TD
+()Tj
+/T1_1 9 Tf
+10 -1 Td
+(Developed a generative AI interview simulator that reads candidate profi\les, retrieves context via RAG, generates)Tj
+0 -11.6 TD
+(role-specific questions with the Claude API, and outputs structured summ\aries.)Tj
+/T1_1 8 Tf
+-10 -10.6 Td
+()Tj
+/T1_1 9 Tf
+10 -1 Td
+(Implemented the full RAG pipeline: text chunking, sentence-transformer e\mbeddings, and role-specific ChromaDB)Tj
+T*
+(collections for semantic search.)Tj
+/T1_1 8 Tf
+-10 -10.6 Td
+()Tj
+/T1_1 9 Tf
+10 -1 Td
+(Added an LLM-failure fallback to keep the pipeline running, and logged r\etrieval queries and source chunks for traceability.)Tj
+/T1_1 8 Tf
+-10 -10.6 Td
+()Tj
+/T1_1 9 Tf
+10 -1 Td
+(Released the system with a FastAPI backend and Next.js front end; docume\nted the architecture.)Tj
+/T1_0 9 Tf
+-10 -14.6 Td
+(VisionEdge: Real-Time Video Detection Pipeline)Tj
+/T1_1 9 Tf
+478.22 0 Td
+(2026)Tj
+0.267 0.267 0.267 rg
+/T1_2 9 Tf
+-478.22 -11.6 Td
+(Python, FastAPI, TensorRT, CuPy, PyAV, aiortc, React)Tj
+0 0 0 rg
+/T1_1 8 Tf
+0 -10.6 TD
+()Tj
+/T1_1 9 Tf
+10 -1 Td
+(Designed and tested a FastAPI backend for GPU-accelerated real-time obje\ct detection with TensorRT.)Tj
+/T1_1 8 Tf
+-10 -10.6 Td
+()Tj
+/T1_1 9 Tf
+10 -1 Td
+(Used async code to process several video streams at once, reaching 3.05x\ the speed of native PyTorch with under 4 ms)Tj
+0 -11.6 TD
+(average latency.)Tj
+/T1_1 8 Tf
+-10 -10.6 Td
+()Tj
+/T1_1 9 Tf
+10 -1 Td
+(Built a live telemetry API with server-sent events and deployed it as tw\o Docker services that keep running when optional)Tj
+T*
+(dependencies are missing.)Tj
+/T1_0 9 Tf
+-10 -14.6 Td
+(AI Real Estate Investment Decision Platform)Tj
+/T1_1 9 Tf
+450.203 0 Td
+(2025 - 2026)Tj
+0.267 0.267 0.267 rg
+/T1_2 9 Tf
+-450.203 -11.6 Td
+(Python, scikit-learn, Pandas, NumPy, Django, MySQL, Joblib)Tj
+0 0 0 rg
+/T1_1 8 Tf
+0 -10.6 TD
+()Tj
+/T1_1 9 Tf
+10 -1 Td
+(Cleaned property data, trained Random Forest models to predict market va\lue and rental income, and evaluated their)Tj
+0 -11.6 TD
+(performance.)Tj
+/T1_1 8 Tf
+-10 -10.6 Td
+()Tj
+/T1_1 9 Tf
+10 -1 Td
+(Integrated the trained models into a Django web app that gives users pro\perty value predictions.)Tj
+/T1_1 8 Tf
+-10 -10.6 Td
+()Tj
+/T1_1 9 Tf
+10 -1 Td
+(Built a financial analysis module and a MySQL dashboard with downloadabl\e PDF reports.)Tj
+0.122 0.227 0.373 rg
+/T1_0 10 Tf
+-10 -18.6 Td
+(WORK EXPERIENCE)Tj
+ET
+q
+1 0 0 1 48.51969 280.474 cm
+0.122 0.227 0.373 RG
+0.6 w 1 J 
+0 0 m
+498.236 0 l
+S
+Q
+BT
+0 0 0 rg
+/T1_0 9 Tf
+48.52 268.474 Td
+(Python Full Stack Intern)Tj
+/T1_1 9 Tf
+415.184 0 Td
+(Feb 2026 - Jun 2026)Tj
+0.267 0.267 0.267 rg
+/T1_2 9 Tf
+-415.184 -11.6 Td
+(Skyllx Technologies Pvt. Ltd., Bangalore)Tj
+0 0 0 rg
+/T1_1 8 Tf
+0 -10.6 TD
+()Tj
+/T1_1 9 Tf
+10 -1 Td
+(Built full-stack websites with the Django framework, including REST APIs\, sessions, and authentication.)Tj
+/T1_1 8 Tf
+-10 -10.6 Td
+()Tj
+/T1_1 9 Tf
+10 -1 Td
+(Learned and applied Python libraries, including Pandas and NumPy, during\ development.)Tj
+/T1_1 8 Tf
+-10 -10.6 Td
+()Tj
+/T1_1 9 Tf
+10 -1 Td
+(Worked with developers on documentation and technical enhancements.)Tj
+0.122 0.227 0.373 rg
+/T1_0 10 Tf
+-10 -18.6 Td
+(EDUCATION)Tj
+ET
+q
+1 0 0 1 48.51969 199.874 cm
+0.122 0.227 0.373 RG
+0.6 w 1 J 
+0 0 m
+498.236 0 l
+S
+Q
+BT
+0 0 0 rg
+/T1_0 9 Tf
+48.52 187.874 Td
+(Sri Siddhartha Institute of Technology, Tumkuru)Tj
+/T1_1 9 Tf
+413.177 0 Td
+(Sep 2024 - Aug 2026)Tj
+-413.177 -11.6 Td
+(MCA, CGPA 8.7/10)Tj
+/T1_0 9 Tf
+0 -13.6 TD
+(Government First Grade College, Tumkuru)Tj
+/T1_1 9 Tf
+415.184 0 Td
+(Oct 2021 - Sep 2024)Tj
+-415.184 -11.6 Td
+(BSc Computer Science, CGPA 7.66/10)Tj
+0.122 0.227 0.373 rg
+/T1_0 10 Tf
+0 -18.6 TD
+(CERTIFICATIONS)Tj
+ET
+q
+1 0 0 1 48.51969 128.874 cm
+0.122 0.227 0.373 RG
+0.6 w 1 J 
+0 0 m
+498.236 0 l
+S
+Q
+BT
+0 0 0 rg
+/T1_1 8 Tf
+48.52 117.874 Td
+()Tj
+/T1_1 9 Tf
+10 -1 Td
+(AI-Machine Learning Engineer Certificate \(150 hours\), Reliance Foundat\ion Skilling Academy via Skill India Digital)Tj
+0 -11.6 TD
+(\(NSDC\), Aug 2026)Tj
+/T1_1 8 Tf
+-10 -10.6 Td
+()Tj
+/T1_1 9 Tf
+10 -1 Td
+(Django Full Stack Development, SSIT Tumkuru, May 2025)Tj
+/T1_1 8 Tf
+-10 -10.6 Td
+()Tj
+/T1_1 9 Tf
+10 -1 Td
+(Junior Software Developer \(SSC/Q0508\), NSQF Level 3, Skill India \(NAS\SCOM\), Jul 2024)Tj
+0.122 0.227 0.373 rg
+/T1_0 10 Tf
+-10 -18.6 Td
+(LANGUAGES)Tj
+ET
+q
+1 0 0 1 48.51969 59.87402 cm
+0.122 0.227 0.373 RG
+0.6 w 1 J 
+0 0 m
+498.236 0 l
+S
+Q
+BT
+0 0 0 rg
+/T1_1 9 Tf
+48.52 47.874 Td
+(Kannada \(native\) | English \(professional\) | Hindi \(conversational\)\)Tj
+ET
+
+Q
+
+endstream
+endobj
+18 0 obj
+<<
+/Length 299
+>>
+stream
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+BT
+/F1 8.4 Tf
+10.08 TL
+ET
+BT
+1 0 0 1 208.3122 762.5898 Tm
+(github\056com\057Usman1032) Tj
+T*
+ET
+BT
+1 0 0 1 297.0162 762.5898 Tm
+( \174 ) Tj
+T*
+ET
+BT
+1 0 0 1 303.8706 762.5898 Tm
+(md\055usman\055ai\056github\056io) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+xref
+0 19
+0000000000 65535 f 
+0000000015 00000 n 
+0000000100 00000 n 
+0000000159 00000 n 
+0000000328 00000 n 
+0000000361 00000 n 
+0000000408 00000 n 
+0000000457 00000 n 
+0000000526 00000 n 
+0000000628 00000 n 
+0000000725 00000 n 
+0000000831 00000 n 
+0000000886 00000 n 
+0000000920 00000 n 
+0000001255 00000 n 
+0000001363 00000 n 
+0000001568 00000 n 
+0000001784 00000 n 
+0000008705 00000 n 
+trailer
+<<
+/Size 19
+/Root 1 0 R
+/Info 13 0 R
+/ID [ <7b0b0dc9f8e021c0a7eb3a37b52a771b> <349ad104373d6053bcaaed33bb42a153> ]
+>>
+startxref
+9056
+%%EOF
