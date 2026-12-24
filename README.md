@@ -4,7 +4,7 @@
 
 Entry-level AI/ML engineer in Bangalore. I build AI systems end to end, from data and embeddings to model integration and a working API. I'm looking for my first AI/ML engineering role.
 
-**Portfolio:** https://usman1032.github.io
+**Portfolio:** https://md-usman-ai.github.io/
 **Email:** mohammedusmanf483@gmail.com
 **LinkedIn:** [Mohammed-Usman-F](https://linkedin.com/in/Mohammed-Usman-F)
 
